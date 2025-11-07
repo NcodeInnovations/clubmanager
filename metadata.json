@@ -1,0 +1,5 @@
+{
+  "name": "Badminton Club Manager",
+  "description": "A web application for managing a badminton club's tournaments, teams, and players. Admins can manage club details, while players can log in and view tournament schedules.",
+  "requestFramePermissions": []
+}
